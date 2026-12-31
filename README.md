@@ -229,3 +229,9 @@ LLM sees them) and the runner scripts themselves:
   `bpy` is already in scope.
 - `model_csg` (OpenSCAD): plain OpenSCAD source, e.g.
   `difference() { cube([20,20,10]); cylinder(h=12, r=4); }`.
+
+## License
+
+The project is licensed under the MIT License; see [LICENSE](LICENSE).
+
+Third-party components and their licences are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
