@@ -1,6 +1,7 @@
 [project]
 name = "mcp-3d-modeler"
 version = "0.1.0"
+license = { text = "MIT" }
 description = "MCP server exposing CadQuery, Blender, trimesh, and OpenSCAD as 3D modeling tools for LLMs"
 requires-python = ">=3.11"
 dependencies = [
